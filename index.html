@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Resume Scanner</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Resume Scanner System</h1>
+    <p class="subtitle">Upload your resume and get instant skill matching</p>
+
+    <form action="/upload" method="post" enctype="multipart/form-data" class="upload-box">
+        <input type="file" name="resume" required>
+        <button type="submit">Scan Resume</button>
+    </form>
+</div>
+
+</body>
+</html>

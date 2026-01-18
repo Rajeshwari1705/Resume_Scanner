@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Resume Scanner</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Scan Result</h1>
+
+    <div class="result-box">
+        <p><b>Email:</b> <span th:text="${email}"></span></p>
+        <p><b>Phone:</b> <span th:text="${phone}"></span></p>
+        <p><b>Skill Match:</b> <span th:text="${score}"></span>%</p>
+        <p class="status" th:text="${status}"></p>
+    </div>
+
+    <a href="/" class="back-btn">Scan Another Resume</a>
+</div>
+
+</body>
+</html>
